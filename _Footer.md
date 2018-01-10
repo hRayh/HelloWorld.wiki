@@ -1,0 +1,1 @@
+Ray decides a footer will be more professional. He decides the footer should have an #h1 
